@@ -1,0 +1,128 @@
+:root {
+    --page-background: #ffffff;
+    --text-color: #000000;
+    --button-color: #ffc06e;
+    --button-hover-color: #8D8DFF;
+    --header-background: #F9F6F3;
+    --projects-background: #F3C7F9;
+    --info-background: #F6F3F9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: Monospace;
+    color: var(--text-color);
+    scroll-behavior: smooth;
+}
+
+body {
+    padding: 1em;
+    background-color: var(--page-background);
+}
+
+h1, h2, h3 {
+    font-family: Monospace;
+}
+
+nav {
+    margin: 1em auto 3em auto;
+    width: min(1000px, 100%);
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 1em;
+}
+
+nav li:first-child {
+    margin-right: auto;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+header, section {
+    margin: 2em auto;
+    width: min(75em, 100%);
+    background-color: var(--header-background);
+    padding: min(2em, 15%);
+    border-radius: 1em;
+}
+
+#projects {
+    background-color: var(--projects-background);
+}
+
+#info {
+    background-color: var(--info-background);
+}
+
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3em;
+}
+
+header img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.text-container {
+    flex: 0 1 34em;
+}
+
+.text-container p {
+    margin: .75em 0 1em 0;
+}
+
+.cta-button {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--text-color);
+    background-color: var(--button-color);
+    padding: .75em 1.25em;
+    border-radius: .5em;
+    font-weight: bold;
+}
+
+.cta-button:hover {
+    background-color: var(--button-hover-color);
+    color: white;
+}
+
+footer {
+    margin: 2em auto;
+    width: min(75em, 100%);
+    text-align: center;
+    padding: 1em;
+    color: var(--text-color);
+}
+
+@media (max-width: 600px) {
+    .flex-container {
+        gap: 1.5em;
+    }
+    header img {
+        width: 150px;
+        height: 150px;
+    }
+}
